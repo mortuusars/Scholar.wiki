@@ -1,4 +1,4 @@
-_This page is only highlighting **new** changes, it's not a full guide on how to add support modded booshelf. <br>
+_This page is only highlighting **new** changes, it's not a full guide on how to add support for modded booshelf. <br>
 But it's not that hard.<br>You can check Scholar's built in resourcepacks for examples. If you have any questions - feel free to reach me out on [Discord](https://discord.gg/FzHKGDW2et) or anywhere alse._
 
 ---
